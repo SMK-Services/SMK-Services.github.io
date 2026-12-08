@@ -1,0 +1,10 @@
+{%- assign base = include.base -%}
+{%- assign exts = "jpg,jpeg,png,webp,gif" | split: "," -%}
+{%- assign chosen = "" -%}
+{%- for ext in exts -%}
+  {%- assign candidate = "/assets/images/projects/" | append: base | append: "." | append: ext -%}
+  {%- assign hit = site.static_files | where: "path", candidate -%}
+  {%- if chosen == "" and hit.size > 0 -%}{%- assign chosen = candidate -%}{%- endif -%}
+{%- endfor -%}
+{%- if chosen == "" -%}{%- assign chosen = "/assets/images/projects/" | append: base | append: ".svg" -%}{%- endif -%}
+<img src="{{ chosen | relative_url }}" alt="{{ include.alt | default: base }}"{% if include.img_class %} class="{{ include.img_class }}"{% endif %}>

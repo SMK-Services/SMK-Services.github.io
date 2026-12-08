@@ -11,7 +11,7 @@ dashboards and an AI-powered robot.
 <div class="project-grid">
 
   <article class="project-card">
-    <img src="{{ '/assets/images/projects/tsn.svg' | relative_url }}" alt="Heterogeneous TSN network diagram">
+    {% include project-image.html base="tsn" alt="Heterogeneous TSN network diagram" %}
     <div class="project-body">
       <h3>Heterogeneous TSN Configurator</h3>
       <div class="project-tags">
@@ -37,7 +37,7 @@ dashboards and an AI-powered robot.
   </article>
 
   <article class="project-card">
-    <img src="{{ '/assets/images/projects/opcua.svg' | relative_url }}" alt="OPC UA publish-subscribe data plane">
+    {% include project-image.html base="opcua" alt="OPC UA publish-subscribe data plane" %}
     <div class="project-body">
       <h3>OPC UA (FX) Data Plane</h3>
       <div class="project-tags">
@@ -61,7 +61,7 @@ dashboards and an AI-powered robot.
   </article>
 
   <article class="project-card">
-    <img src="{{ '/assets/images/projects/lifi.svg' | relative_url }}" alt="LiFi optical wireless link">
+    {% include project-image.html base="lifi" alt="LiFi optical wireless link" %}
     <div class="project-body">
       <h3>LiFi Network Configuration</h3>
       <div class="project-tags">
@@ -84,7 +84,7 @@ dashboards and an AI-powered robot.
   </article>
 
   <article class="project-card">
-    <img src="{{ '/assets/images/projects/network.svg' | relative_url }}" alt="Network configuration and security">
+    {% include project-image.html base="network" alt="Network configuration and security" %}
     <div class="project-body">
       <h3>Network Configuration &amp; Security</h3>
       <div class="project-tags">
@@ -109,21 +109,21 @@ dashboards and an AI-powered robot.
   </article>
 
   <article class="project-card">
-    <img src="{{ '/assets/images/projects/fullstack.svg' | relative_url }}" alt="Full-stack web application layers">
+    {% include project-image.html base="fullstack" alt="Full-stack web application layers" %}
     <div class="project-body">
       <h3>Full-Stack Web Development</h3>
       <div class="project-tags">
         <span class="project-tag">Flask</span>
         <span class="project-tag">Chart.js</span>
         <span class="project-tag">TypeScript</span>
-        <span class="project-tag">Node</span>
+        <span class="project-tag">React</span>
         <span class="project-tag">Jekyll</span>
       </div>
       <p>End-to-end web applications — dashboards, APIs, streaming and static
       sites — from the database up to the UI.</p>
       <ul>
         <li>Arduino Sensor Monitor: Flask + Chart.js + SQLite live charts</li>
-        <li>TypeScript dashboards for WireVault and SKYSENTRY</li>
+        <li>React + Supabase client sites with admin panels</li>
         <li>Self-hosted IPTV: nginx-rtmp with an M3U / XMLTV API</li>
         <li>This site, built with Jekyll and deployed via GitHub Actions</li>
       </ul>
@@ -135,7 +135,32 @@ dashboards and an AI-powered robot.
   </article>
 
   <article class="project-card">
-    <img src="{{ '/assets/images/projects/ai-robot.svg' | relative_url }}" alt="AI robot">
+    {% include project-image.html base="mi-ropools" alt="Mi&amp;Ro Pools website" img_class="logo" %}
+    <div class="project-body">
+      <h3>Mi&amp;Ro Pools — Client Website</h3>
+      <div class="project-tags">
+        <span class="project-tag">React 19</span>
+        <span class="project-tag">Vite</span>
+        <span class="project-tag">Supabase</span>
+        <span class="project-tag">i18next</span>
+        <span class="project-tag">Vercel</span>
+      </div>
+      <p>A production website and admin panel for a pool construction and
+      lining company — built end-to-end and deployed for the client.</p>
+      <ul>
+        <li>React 19 + Vite 7 with React Router and SK/HU localisation</li>
+        <li>Supabase for database, auth, storage and edge functions</li>
+        <li>Admin panel for gallery, products and customer inquiries</li>
+        <li>Secure RLS access control and Vercel deployment</li>
+      </ul>
+      <div class="project-links">
+        <span>Private client project</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="project-card">
+    {% include project-image.html base="ai-robot" alt="AI robot" %}
     <div class="project-body">
       <h3>AI Robot</h3>
       <div class="project-tags">

@@ -188,6 +188,16 @@ html[data-theme="dark"] {
   object-fit: cover;
 }
 
+.project-card img.logo {
+  object-fit: contain;
+  padding: 34px;
+  background: #ffffff;
+}
+
+html[data-theme="dark"] .project-card img.logo {
+  background: #ffffff;
+}
+
 .project-card .project-body {
   display: flex;
   flex-direction: column;
