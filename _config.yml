@@ -4,12 +4,10 @@ author: SMK-Services
 url: "https://smk-services.github.io"
 baseurl: ""
 theme: minima
-show_excerpts: true
 
 header_pages:
   - about.md
   - projects.md
-  - blog/index.md
 
 minima:
   date_format: "%b %-d, %Y"
