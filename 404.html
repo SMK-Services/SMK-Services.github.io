@@ -1,9 +1,15 @@
 ---
-layout: page
-title: "404: Page not found"
+layout: default
+title: "404 — Page not found"
 permalink: /404.html
 ---
 
-Sorry, the page you were looking for doesn't exist.
-
-Try going back to the [home page]({{ "/" | relative_url }}).
+<section class="hero" style="text-align:center; padding-top:64px; padding-bottom:32px;">
+  <p class="hero-eyebrow">404</p>
+  <h1>Page not found</h1>
+  <p class="hero-lead" style="margin-left:auto; margin-right:auto;">The page you are looking for does not exist or has moved.</p>
+  <div class="hero-actions" style="justify-content:center;">
+    <a class="btn btn-primary" href="{{ '/' | relative_url }}">Back home</a>
+    <a class="btn btn-ghost" href="{{ '/projects/' | relative_url }}">View projects</a>
+  </div>
+</section>

@@ -482,3 +482,107 @@ html[data-theme="dark"] .project-card img.logo {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+// Case study
+.case-study {
+  padding-top: 8px;
+}
+
+.cs-hero {
+  padding: 8px 0 4px;
+}
+
+.cs-hero h1 {
+  margin: 6px 0 12px;
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.cs-hero .hero-lead {
+  margin-bottom: 18px;
+}
+
+.cs-hero .project-tags {
+  margin: 0 0 20px;
+}
+
+.cs-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin: 22px 0 8px;
+}
+
+.cs-metric {
+  padding: 16px 18px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+}
+
+.cs-metric .k {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--tag-text);
+}
+
+.cs-metric .l {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  color: var(--card-muted);
+}
+
+.cs-figure {
+  margin: 22px 0;
+}
+
+.cs-figure img {
+  display: block;
+  width: 100%;
+  background: #f7f9fc;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+}
+
+.cs-figure figcaption {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--card-muted);
+}
+
+.cs-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.cs-gallery a {
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+  line-height: 0;
+}
+
+.cs-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+.cs-gallery a:hover img {
+  transform: scale(1.04);
+}
+
+.cs-back {
+  margin-top: 44px;
+}
+
+@include media-query($on-palm) {
+  .cs-gallery {
+    grid-template-columns: 1fr;
+  }
+}

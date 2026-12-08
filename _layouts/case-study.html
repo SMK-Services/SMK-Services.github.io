@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="case-study">
+  <header class="cs-hero">
+    {%- if page.category -%}<p class="hero-eyebrow">{{ page.category }}</p>{%- endif -%}
+    <h1>{{ page.title }}</h1>
+    {%- if page.summary -%}<p class="hero-lead">{{ page.summary }}</p>{%- endif -%}
+    {%- if page.tags -%}
+      <div class="project-tags">
+        {%- for t in page.tags -%}<span class="project-tag">{{ t }}</span>{%- endfor -%}
+      </div>
+    {%- endif -%}
+    <div class="hero-actions">
+      {%- if page.repo -%}<a class="btn btn-primary" href="{{ page.repo }}">View repository</a>{%- endif -%}
+      <a class="btn btn-ghost" href="{{ '/projects/' | relative_url }}">All projects</a>
+    </div>
+  </header>
+
+  {{ content }}
+
+  <p class="cs-back"><a href="{{ '/projects/' | relative_url }}">← Back to all projects</a></p>
+</article>

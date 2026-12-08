@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smk-services.github.io/sitemap.xml

@@ -17,6 +17,12 @@ minima:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Privacy-friendly analytics (optional). Uncomment and set your GoatCounter
+# subdomain to enable page-view tracking.
+# analytics:
+#   goatcounter: your-subdomain
 
 exclude:
   - Gemfile

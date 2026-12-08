@@ -38,6 +38,7 @@ AI-powered robot.
         <li><strong>Industrial software</strong> — Automation Studio and UaExpert for system commissioning</li>
       </ul>
       <div class="project-links">
+        <a href="{{ '/projects/tsn-opcua/' | relative_url }}">Case study →</a>
         <a href="https://github.com/SMK-Services/time-sensitive-network-configurator">GitHub →</a>
       </div>
     </div>
