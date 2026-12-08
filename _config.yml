@@ -8,11 +8,13 @@ theme: minima
 header_pages:
   - about.md
   - projects.md
+  - contact.md
 
 minima:
   date_format: "%b %-d, %Y"
   social_links:
     - { platform: github, user_url: "https://github.com/SMK-Services" }
+    - { platform: linkedin, user_url: "https://www.linkedin.com/in/dominik-smolka-511487408/" }
 
 plugins:
   - jekyll-feed

@@ -58,8 +58,12 @@ layout: landing
 
 <section>
   <div class="cta">
-    <h2>See the full portfolio</h2>
-    <p>TSN, OPC UA, LiFi, network security, full-stack applications and an AI robot.</p>
-    <a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">View all projects</a>
+    <h2>Have a project in mind?</h2>
+    <p>TSN, OPC UA, LiFi, network security, full-stack applications and edge AI.</p>
+    <div class="hero-actions" style="justify-content:center;">
+      <a class="btn btn-primary" href="mailto:dominik.smolka9@gmail.com">Email me</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/dominik-smolka-511487408/" style="border-color: rgba(255,255,255,0.6); color:#ffffff !important;">LinkedIn</a>
+      <a class="btn btn-ghost" href="{{ '/projects/' | relative_url }}" style="border-color: rgba(255,255,255,0.6); color:#ffffff !important;">View projects</a>
+    </div>
   </div>
 </section>

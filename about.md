@@ -20,3 +20,8 @@ and the network in between to the web interface on top.
 
 See the [projects page](/projects/) for details, and the code on
 [GitHub](https://github.com/SMK-Services).
+
+## Get in touch
+
+- **Email** — [dominik.smolka9@gmail.com](mailto:dominik.smolka9@gmail.com)
+- **LinkedIn** — [linkedin.com/in/dominik-smolka-511487408](https://www.linkedin.com/in/dominik-smolka-511487408/)
