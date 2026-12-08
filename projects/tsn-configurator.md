@@ -4,7 +4,6 @@ title: Heterogeneous TSN Configurator
 category: Embedded & industrial networking
 summary: A centralized CNC that unifies wireless ESP32 nodes and a wired STM32 TSN endpoint under one IEEE 802.1Qcc control plane — running entirely on a Raspberry Pi 5.
 tags: [TSN, IEEE 802.1Qcc, ESP32, STM32, OPC UA, MQTT, C11]
-repo: https://github.com/SMK-Services/time-sensitive-network-configurator
 permalink: /projects/tsn-configurator/
 ---
 
@@ -61,5 +60,5 @@ STM32 · Raspberry Pi 5 · Raspberry Pi OS with a PREEMPT_RT kernel
 
 ## Repository
 
-The full source, firmware agents and documentation live in the repository linked
-above.
+The source, firmware agents and documentation are kept private. Get in touch for
+details.

@@ -4,7 +4,6 @@ title: TSN & OPC UA Configuration
 category: Industrial networking
 summary: Implementation and verification of a pilot Time-Sensitive Networking (TSN) workstation for modern industrial real-time communication.
 tags: [TSN, OPC UA FX, IEEE 802.1AS, 802.1Qbv, B&R PLC, AMD Kria]
-repo: https://github.com/SMK-Services/time-sensitive-network-configurator
 permalink: /projects/tsn-opcua/
 ---
 

@@ -39,7 +39,7 @@ AI-powered robot.
       </ul>
       <div class="project-links">
         <a href="{{ '/projects/tsn-opcua/' | relative_url }}">Case study →</a>
-        <a href="https://github.com/SMK-Services/time-sensitive-network-configurator">GitHub →</a>
+        <span class="private">Private source</span>
       </div>
     </div>
   </article>
@@ -66,7 +66,7 @@ AI-powered robot.
       </ul>
       <div class="project-links">
         <a href="{{ '/projects/tsn-configurator/' | relative_url }}">Case study →</a>
-        <a href="https://github.com/SMK-Services/time-sensitive-network-configurator">GitHub →</a>
+        <span class="private">Private source</span>
       </div>
     </div>
   </article>
@@ -116,7 +116,7 @@ AI-powered robot.
         <li>C++20 daemon with a TypeScript dashboard</li>
       </ul>
       <div class="project-links">
-        <a href="https://github.com/SMK-Services/wirevault">GitHub →</a>
+        <span class="private">Private source</span>
       </div>
     </div>
   </article>
@@ -141,8 +141,7 @@ AI-powered robot.
         <li>This site, built with Jekyll and deployed via GitHub Actions</li>
       </ul>
       <div class="project-links">
-        <a href="https://github.com/SMK-Services/arduino-sensor-monitor">Sensor Monitor →</a>
-        <a href="https://github.com/SMK-Services/iptv-provider">IPTV →</a>
+        <span class="private">Private source</span>
       </div>
     </div>
   </article>
@@ -196,9 +195,11 @@ AI-powered robot.
 
 </div>
 
-## More on GitHub
+## More work
 
-- [SKYSENTRY](https://github.com/SMK-Services/skysentry-drone-warning) — passive drone early-warning mesh (ESP32 + RPi 5 + micro:bit)
-- [WireVault](https://github.com/SMK-Services/wirevault) — VPN vigilance and network security control system
-- [IPTV Provider](https://github.com/SMK-Services/iptv-provider) — self-hosted IPTV for Raspberry Pi 5
-- [Arduino Sensor Monitor](https://github.com/SMK-Services/arduino-sensor-monitor) — real-time Flask + Chart.js dashboard
+- **SKYSENTRY** — passive drone early-warning mesh (ESP32 + RPi 5 + micro:bit)
+- **WireVault** — VPN vigilance and network security control system
+- **IPTV Provider** — self-hosted IPTV for Raspberry Pi 5
+- **Arduino Sensor Monitor** — real-time Flask + Chart.js dashboard
+
+Source for these projects is kept private.

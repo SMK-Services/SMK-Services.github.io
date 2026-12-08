@@ -299,6 +299,11 @@ html[data-theme="dark"] .project-card img.logo {
   font-size: 0.9rem;
 }
 
+.project-links .private {
+  color: var(--card-muted);
+  font-weight: 500;
+}
+
 @include media-query($on-palm) {
   .project-grid {
     grid-template-columns: 1fr;
