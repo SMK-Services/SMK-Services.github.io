@@ -60,7 +60,7 @@ AI-powered robot.
       STM32, NXP and Linux nodes.</p>
       <ul>
         <li>IEEE 802.1Qcc: QoS, VLAN, gPTP time-sync, TAS/GCL and stream reservation</li>
-        <li>Two data planes: ESP32 over MQTT, STM32 over OPC UA</li>
+        <li>Two data planes: ESP32 + ESP32-CAM over MQTT, STM32 over OPC UA (direct)</li>
         <li>Zero-touch onboarding, firmware OTA and a node simulator</li>
         <li>Edge AI: local LLM assistant, policy engine and vision</li>
       </ul>

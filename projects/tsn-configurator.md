@@ -17,8 +17,10 @@ plane: ESP32 wireless nodes and a wired STM32 endpoint are configured,
 time-synchronized and monitored together against **IEEE 802.1Qcc**.
 
 The control-plane core is written in pure **C11** and runs as a headless service
-on a **Raspberry Pi 5**, which is the CNC for the whole network. ESP32, NXP and
-Linux nodes are supported alongside the STM32 wired endpoint.
+on a **Raspberry Pi 5**, which is the CNC for the whole network. The RPi connects
+**directly** to the STM32 over Ethernet (OPC UA + PTP), and wirelessly over MQTT
+to **ESP32 sensor nodes** and an **ESP32-CAM** — no TSN switch in between. NXP and
+Linux nodes are supported as well.
 
 <div class="cs-metrics">
   <div class="cs-metric"><div class="k">2</div><div class="l">Data planes: Wi-Fi/MQTT + wired/OPC UA</div></div>
@@ -29,17 +31,17 @@ Linux nodes are supported alongside the STM32 wired endpoint.
 
 ## Two data planes
 
-- **Wireless plane — ESP32:** nodes speak **MQTT over Wi-Fi**, with QoS and gPTP
-  time synchronization managed by the CNC.
-- **Wired plane — STM32:** the TSN endpoint speaks **OPC UA over Ethernet**,
-  synchronized with **PTP (IEEE 802.1AS / gPTP)** for deterministic data
-  exchange.
+- **Wireless plane — ESP32:** sensor nodes and an **ESP32-CAM** speak **MQTT over
+  Wi-Fi**, with QoS and gPTP time synchronization managed by the CNC.
+- **Wired plane — STM32:** connected **directly** to the Raspberry Pi, the TSN
+  endpoint speaks **OPC UA over Ethernet**, synchronized with **PTP (IEEE 802.1AS
+  / gPTP)** for deterministic data exchange.
 
 ## Architecture
 
 <figure class="cs-figure">
-  <img src="{{ '/assets/img/tsn-configurator-architecture.svg' | relative_url }}" alt="Architecture: CNC on Raspberry Pi 5 managing ESP32 wireless nodes over an MQTT broker and an STM32 wired endpoint through a TSN switch, plus firmware OTA">
-  <figcaption>One CNC control plane over two data planes — MQTT for ESP32 wireless nodes and OPC UA/PTP for the wired STM32 endpoint, with firmware agents and OTA.</figcaption>
+  <img src="{{ '/assets/img/tsn-configurator-architecture.svg' | relative_url }}" alt="Architecture: Raspberry Pi 5 CNC directly connected to an STM32 endpoint over OPC UA/PTP, and wirelessly over MQTT to ESP32 sensor nodes and an ESP32-CAM, plus firmware OTA">
+  <figcaption>The RPi 5 CNC connects directly to the STM32 over OPC UA/PTP and wirelessly over MQTT to ESP32 sensor nodes and the ESP32-CAM — no TSN switch, with firmware agents and OTA.</figcaption>
 </figure>
 
 ## Capabilities
