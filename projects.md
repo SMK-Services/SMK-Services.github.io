@@ -17,7 +17,7 @@ AI-powered robot.
       <a href="{{ '/assets/images/projects/tsn-remoteio.jpg' | relative_url }}"><img src="{{ '/assets/images/projects/tsn-remoteio.jpg' | relative_url }}" alt="TSN with remote I/O"></a>
     </div>
     <div class="project-body">
-      <h3>Heterogeneous TSN &amp; OPC UA</h3>
+      <h3>TSN &amp; OPC UA Configuration</h3>
       <div class="project-tags">
         <span class="project-tag">TSN</span>
         <span class="project-tag">OPC UA FX</span>
@@ -44,21 +44,49 @@ AI-powered robot.
   </article>
 
   <article class="project-card">
+    {% include project-image.html base="tsn" alt="Heterogeneous TSN Configurator control plane" %}
+    <div class="project-body">
+      <h3>Heterogeneous TSN Configurator</h3>
+      <div class="project-tags">
+        <span class="project-tag">TSN</span>
+        <span class="project-tag">IEEE 802.1Qcc</span>
+        <span class="project-tag">C11</span>
+        <span class="project-tag">MQTT</span>
+        <span class="project-tag">RPi 5</span>
+      </div>
+      <p>A centralized controller (CNC) for Heterogeneous TSN — one control
+      plane over a mixed wired and wireless network of ESP32, Raspberry Pi,
+      STM32, NXP and Linux nodes.</p>
+      <ul>
+        <li>IEEE 802.1Qcc: QoS, VLAN, gPTP time-sync, TAS/GCL and stream reservation</li>
+        <li>Two data planes: ESP32 over MQTT, STM32 over OPC UA</li>
+        <li>Zero-touch onboarding, firmware OTA and a node simulator</li>
+        <li>Edge AI: local LLM assistant, policy engine and vision</li>
+      </ul>
+      <div class="project-links">
+        <a href="https://github.com/SMK-Services/time-sensitive-network-configurator">GitHub →</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="project-card">
     {% include project-image.html base="lifi" alt="LiFi optical wireless link" %}
     <div class="project-body">
-      <h3>LiFi Network Configuration</h3>
+      <h3>LiFiMax — OWC Testing &amp; Network Configuration</h3>
       <div class="project-tags">
         <span class="project-tag">LiFi</span>
-        <span class="project-tag">Optical Wireless</span>
-        <span class="project-tag">Networking</span>
+        <span class="project-tag">LiFiMax</span>
+        <span class="project-tag">OWC</span>
+        <span class="project-tag">QoS</span>
       </div>
-      <p>Configuration and integration of LiFi (light-fidelity) optical
-      wireless links, bringing light-based communication into a heterogeneous
-      network testbed.</p>
+      <p>Technical evaluation and functional testing of Optical Wireless
+      Communication (OWC) systems, specifically using LiFiMax technology,
+      including network configuration and integration.</p>
       <ul>
-        <li>LiFi link setup and network integration</li>
-        <li>Coexistence with wireless TSN nodes and gateways</li>
-        <li>Traffic, addressing and connectivity configuration</li>
+        <li><strong>LiFiMax performance testing</strong> — functional measurements of link reliability and speed</li>
+        <li><strong>Throughput analysis</strong> — real-world transmission speed of the LiFiMax system</li>
+        <li><strong>Latency &amp; jitter</strong> — signal delay and stability for real-time communication quality</li>
+        <li><strong>Segment size &amp; QoS</strong> — maximum segment size and QoS for different service types</li>
       </ul>
       <div class="project-links">
         <a href="https://github.com/SMK-Services">GitHub →</a>

@@ -49,7 +49,7 @@ layout: landing
     </div>
     <div class="feature-body">
       <span class="feature-tag">Featured</span>
-      <h2>Heterogeneous TSN &amp; OPC UA</h2>
+      <h2>TSN &amp; OPC UA Configuration</h2>
       <p>A pilot TSN workstation for industrial real-time communication — TSN configuration and CNC, OPC UA PubSub/FX, B&amp;R and edge devices, verified with ProfiShark and Wireshark.</p>
       <div><a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">Explore the work</a></div>
     </div>
