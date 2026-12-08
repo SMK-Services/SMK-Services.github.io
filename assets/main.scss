@@ -200,6 +200,18 @@ html[data-theme="dark"] .project-card img.logo {
 
 .project-card.featured {
   grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+}
+
+.project-card.featured .project-gallery {
+  grid-template-columns: 1fr;
+  align-content: start;
+}
+
+.project-card.featured .project-gallery img {
+  height: auto;
 }
 
 .project-gallery {
@@ -460,5 +472,13 @@ html[data-theme="dark"] .project-card img.logo {
 @include media-query($on-laptop) {
   .feature {
     grid-template-columns: 1fr;
+  }
+
+  .project-card.featured {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card.featured .project-gallery {
+    grid-template-columns: repeat(3, 1fr);
   }
 }

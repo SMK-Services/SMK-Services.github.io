@@ -5,8 +5,8 @@ permalink: /projects/
 ---
 
 Engineering work spanning embedded systems, industrial networking and the web.
-From a heterogeneous Time-Sensitive Networking control plane to full-stack
-dashboards and an AI-powered robot.
+From a TSN and OPC UA pilot workstation to full-stack dashboards and an
+AI-powered robot.
 
 <div class="project-grid">
 
@@ -17,50 +17,28 @@ dashboards and an AI-powered robot.
       <a href="{{ '/assets/images/projects/tsn-remoteio.jpg' | relative_url }}"><img src="{{ '/assets/images/projects/tsn-remoteio.jpg' | relative_url }}" alt="TSN with remote I/O"></a>
     </div>
     <div class="project-body">
-      <h3>Heterogeneous TSN Configurator</h3>
+      <h3>Heterogeneous TSN &amp; OPC UA</h3>
       <div class="project-tags">
         <span class="project-tag">TSN</span>
-        <span class="project-tag">IEEE 802.1Qcc</span>
-        <span class="project-tag">C11</span>
-        <span class="project-tag">MQTT</span>
-        <span class="project-tag">RPi 5</span>
+        <span class="project-tag">OPC UA FX</span>
+        <span class="project-tag">IEEE 802.1AS</span>
+        <span class="project-tag">802.1Qbv</span>
+        <span class="project-tag">B&amp;R PLC</span>
+        <span class="project-tag">AMD Kria</span>
       </div>
-      <p>A centralized controller (CNC) that manages a mixed wired + wireless
-      Time-Sensitive Network from a single control plane — spanning ESP32,
-      Raspberry Pi, STM32, NXP and Linux nodes.</p>
+      <p>Implementation and verification of a pilot Time-Sensitive Networking
+      (TSN) workstation for modern industrial real-time communication —
+      combining TSN configuration, OPC UA data exchange and edge devices.</p>
       <ul>
-        <li>QoS, VLAN, TAS/GCL, gPTP time-sync and stream reservation</li>
-        <li>Two data planes: ESP32 over MQTT, STM32 over OPC UA</li>
-        <li>Zero-touch onboarding, firmware OTA and a node simulator</li>
-        <li>Edge AI: local LLM assistant, policy engine and vision</li>
-        <li>Testbed with AMD Kria FPGAs, RPi 5 end nodes and remote I/O</li>
+        <li><strong>TSN configuration &amp; CNC</strong> — Centralized Network Configuration with professional TSN Configurator tools</li>
+        <li><strong>Infrastructure</strong> — B&amp;R PLC, remote I/O module and TSN-enabled switches</li>
+        <li><strong>Advanced architectures</strong> — OPC UA PubSub and OPC UA FX models for deterministic data exchange</li>
+        <li><strong>Edge integration</strong> — AMD Kria KD240 and Raspberry Pi 4 in the TSN ecosystem</li>
+        <li><strong>Traffic analysis</strong> — ProfiShark 1G and Wireshark verifying nanosecond-level sync and QoS (802.1AS, 802.1Qbv, 802.1br)</li>
+        <li><strong>Industrial software</strong> — Automation Studio and UaExpert for system commissioning</li>
       </ul>
       <div class="project-links">
         <a href="https://github.com/SMK-Services/time-sensitive-network-configurator">GitHub →</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="project-card">
-    {% include project-image.html base="opcua" alt="OPC UA publish-subscribe data plane" %}
-    <div class="project-body">
-      <h3>OPC UA (FX) Data Plane</h3>
-      <div class="project-tags">
-        <span class="project-tag">OPC UA FX</span>
-        <span class="project-tag">PubSub</span>
-        <span class="project-tag">C2C</span>
-        <span class="project-tag">802.1AS PTP</span>
-      </div>
-      <p>The wired TSN endpoint speaks OPC UA over Ethernet, synchronized with
-      PTP/gPTP and integrated into the TSN control plane.</p>
-      <ul>
-        <li>OPC UA FX PubSub / C2C transported over MQTT</li>
-        <li>Structured information modeling for field devices</li>
-        <li>Precise time synchronization with IEEE 802.1AS</li>
-        <li>Secure, auditable publish/subscribe messaging</li>
-      </ul>
-      <div class="project-links">
-        <a href="https://github.com/SMK-Services/time-sensitive-network-configurator#opc-ua-data-plane--ptp">Read more →</a>
       </div>
     </div>
   </article>
