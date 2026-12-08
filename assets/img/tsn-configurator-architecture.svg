@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="Heterogeneous TSN Configurator architecture: CNC on Raspberry Pi 5 managing ESP32 wireless nodes over MQTT and an STM32 wired endpoint over OPC UA with PTP">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#94a3b8; stroke-width:1.5; }
+      .accent { fill:#eff4ff; stroke:#2563eb; stroke-width:1.5; }
+      .t { font-family:'DejaVu Sans',Arial,Helvetica,sans-serif; fill:#0f172a; font-weight:700; }
+      .s { font-family:'DejaVu Sans',Arial,Helvetica,sans-serif; fill:#64748b; }
+      .l { font-family:'DejaVu Sans',Arial,Helvetica,sans-serif; fill:#2563eb; font-weight:700; }
+      .ln { stroke:#2563eb; stroke-width:2; fill:none; }
+      .dash { stroke:#94a3b8; stroke-width:2; fill:none; stroke-dasharray:6 5; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="520" fill="#f7f9fc"/>
+  <text class="s" x="40" y="45" font-size="13">Heterogeneous TSN — one control plane, two data planes</text>
+
+  <!-- CNC -->
+  <rect class="accent" x="40" y="150" width="250" height="220" rx="12"/>
+  <text class="t" x="165" y="188" text-anchor="middle" font-size="16">CNC — Raspberry Pi 5</text>
+  <text class="s" x="165" y="218" text-anchor="middle" font-size="12">C11 control-plane core</text>
+  <text class="s" x="165" y="242" text-anchor="middle" font-size="12">htsn-cli dashboard</text>
+  <text class="s" x="165" y="266" text-anchor="middle" font-size="12">SQLite · monitoring</text>
+  <text class="s" x="165" y="290" text-anchor="middle" font-size="12">Edge AI: LLM + vision</text>
+
+  <!-- Broker -->
+  <rect class="box" x="380" y="70" width="150" height="90" rx="12"/>
+  <text class="t" x="455" y="105" text-anchor="middle" font-size="15">MQTT Broker</text>
+  <text class="s" x="455" y="128" text-anchor="middle" font-size="12">FXMQTT</text>
+
+  <!-- Switch -->
+  <rect class="box" x="380" y="300" width="150" height="90" rx="12"/>
+  <text class="t" x="455" y="335" text-anchor="middle" font-size="15">TSN Switch</text>
+  <text class="s" x="455" y="358" text-anchor="middle" font-size="12">802.1Qbv</text>
+
+  <!-- ESP32 -->
+  <rect class="box" x="650" y="45" width="300" height="115" rx="12"/>
+  <text class="t" x="800" y="82" text-anchor="middle" font-size="15">ESP32 wireless nodes</text>
+  <text class="s" x="800" y="107" text-anchor="middle" font-size="12">MQTT over Wi-Fi</text>
+  <text class="s" x="800" y="128" text-anchor="middle" font-size="12">QoS · gPTP time sync</text>
+
+  <!-- STM32 -->
+  <rect class="box" x="650" y="285" width="300" height="115" rx="12"/>
+  <text class="t" x="800" y="322" text-anchor="middle" font-size="15">STM32 wired endpoint</text>
+  <text class="s" x="800" y="347" text-anchor="middle" font-size="12">OPC UA over Ethernet</text>
+  <text class="s" x="800" y="368" text-anchor="middle" font-size="12">IEEE 802.1AS / gPTP</text>
+
+  <!-- Agents -->
+  <rect class="box" x="40" y="410" width="250" height="80" rx="12" stroke-dasharray="6 5"/>
+  <text class="t" x="165" y="445" text-anchor="middle" font-size="14">Firmware agents + OTA</text>
+  <text class="s" x="165" y="468" text-anchor="middle" font-size="12">zero-touch onboarding</text>
+
+  <!-- Links -->
+  <line class="ln" x1="290" y1="192" x2="375" y2="112" marker-end="url(#arr)"/>
+  <line class="ln" x1="530" y1="112" x2="645" y2="100" marker-end="url(#arr)"/>
+  <text class="l" x="590" y="90" text-anchor="middle" font-size="11">Wi-Fi / MQTT</text>
+
+  <line class="ln" x1="290" y1="330" x2="375" y2="340" marker-end="url(#arr)"/>
+  <line class="ln" x1="530" y1="345" x2="645" y2="342" marker-end="url(#arr)"/>
+  <text class="l" x="590" y="332" text-anchor="middle" font-size="11">Ethernet / OPC UA</text>
+
+  <line class="dash" x1="165" y1="370" x2="165" y2="405" marker-end="url(#arr)"/>
+  <text class="s" x="175" y="392" font-size="10">flash / OTA</text>
+</svg>

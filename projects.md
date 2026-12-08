@@ -65,6 +65,7 @@ AI-powered robot.
         <li>Edge AI: local LLM assistant, policy engine and vision</li>
       </ul>
       <div class="project-links">
+        <a href="{{ '/projects/tsn-configurator/' | relative_url }}">Case study →</a>
         <a href="https://github.com/SMK-Services/time-sensitive-network-configurator">GitHub →</a>
       </div>
     </div>
