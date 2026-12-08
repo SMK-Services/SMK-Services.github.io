@@ -10,8 +10,12 @@ dashboards and an AI-powered robot.
 
 <div class="project-grid">
 
-  <article class="project-card">
-    {% include project-image.html base="tsn" alt="Heterogeneous TSN network diagram" %}
+  <article class="project-card featured">
+    <div class="project-gallery">
+      <a href="{{ '/assets/images/projects/tsn-kria.jpg' | relative_url }}"><img src="{{ '/assets/images/projects/tsn-kria.jpg' | relative_url }}" alt="TSN with AMD Kria FPGAs"></a>
+      <a href="{{ '/assets/images/projects/tsn-rpi5.jpg' | relative_url }}"><img src="{{ '/assets/images/projects/tsn-rpi5.jpg' | relative_url }}" alt="TSN with Raspberry Pi 5 end nodes"></a>
+      <a href="{{ '/assets/images/projects/tsn-remoteio.jpg' | relative_url }}"><img src="{{ '/assets/images/projects/tsn-remoteio.jpg' | relative_url }}" alt="TSN with remote I/O"></a>
+    </div>
     <div class="project-body">
       <h3>Heterogeneous TSN Configurator</h3>
       <div class="project-tags">
@@ -29,6 +33,7 @@ dashboards and an AI-powered robot.
         <li>Two data planes: ESP32 over MQTT, STM32 over OPC UA</li>
         <li>Zero-touch onboarding, firmware OTA and a node simulator</li>
         <li>Edge AI: local LLM assistant, policy engine and vision</li>
+        <li>Testbed with AMD Kria FPGAs, RPi 5 end nodes and remote I/O</li>
       </ul>
       <div class="project-links">
         <a href="https://github.com/SMK-Services/time-sensitive-network-configurator">GitHub →</a>
