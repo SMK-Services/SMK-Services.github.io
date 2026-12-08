@@ -40,7 +40,7 @@ Linux nodes are supported as well.
 ## Architecture
 
 <figure class="cs-figure">
-  <img src="{{ '/assets/img/tsn-configurator-architecture.svg' | relative_url }}" alt="Architecture: Raspberry Pi 5 CNC directly connected to an STM32 endpoint over OPC UA/PTP, and wirelessly over MQTT to ESP32 sensor nodes and an ESP32-CAM, plus firmware OTA">
+  <img src="{{ '/assets/img/tsn-configurator-topology.svg' | relative_url }}" alt="Architecture: Raspberry Pi 5 CNC directly connected to an STM32 endpoint over OPC UA/PTP, and wirelessly over MQTT to ESP32 sensor nodes and an ESP32-CAM, plus firmware OTA">
   <figcaption>The RPi 5 CNC connects directly to the STM32 over OPC UA/PTP and wirelessly over MQTT to ESP32 sensor nodes and the ESP32-CAM — no TSN switch, with firmware agents and OTA.</figcaption>
 </figure>
 

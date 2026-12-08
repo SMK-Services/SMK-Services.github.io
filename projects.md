@@ -45,7 +45,7 @@ AI-powered robot.
   </article>
 
   <article class="project-card">
-    {% include project-image.html base="tsn" alt="Heterogeneous TSN Configurator control plane" %}
+    <img class="diagram" src="{{ '/assets/img/tsn-configurator-topology.svg' | relative_url }}" alt="Heterogeneous TSN Configurator: RPi CNC connected to ESP32 nodes, ESP32-CAM and STM32">
     <div class="project-body">
       <h3>Heterogeneous TSN Configurator</h3>
       <div class="project-tags">

@@ -194,6 +194,11 @@ html[data-theme="dark"] {
   background: #ffffff;
 }
 
+.project-card img.diagram {
+  object-fit: contain;
+  background: #f7f9fc;
+}
+
 html[data-theme="dark"] .project-card img.logo {
   background: #ffffff;
 }
